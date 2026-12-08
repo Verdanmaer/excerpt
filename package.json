@@ -1,0 +1,14 @@
+{
+  "name": "excerpt",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w @excerpt/server\" \"npm run dev -w @excerpt/web\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
